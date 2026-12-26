@@ -6,7 +6,7 @@ It is a plain static site. There is no build step, no server and no account.
 
 ## Put it on the web
 
-**GitHub Pages:** open *Settings → Pages* and choose *GitHub Actions* as the source. Every push to `main` then puts the site online by itself (see `.github/workflows/pages.yml`), at `https://fortisross14-pixel.github.io/campo-learning/`.
+**GitHub Pages:** open *Settings → Pages*, choose *Deploy from a branch*, then `main` and `/ (root)`, and save. After a few minutes it is at `https://fortisross14-pixel.github.io/campo-learning/`.
 
 **Vercel, Netlify or Cloudflare Pages:** import the repository, choose no framework, leave the build command empty, and use the root folder as the output.
 
