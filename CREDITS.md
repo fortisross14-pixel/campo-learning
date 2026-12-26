@@ -1,0 +1,352 @@
+# Pictures
+
+Most pictures came from Wikimedia Commons, where they are listed as public domain or freely licensed. The exact licence of each one has not been checked again for this repository. The credits page inside the app names the licences that ask for a mention.
+
+## Works of art
+
+- 1814, the Campaign of France, print after Ernest Meissonier, 1864
+- A Battle seen from Battalion HQ, Edward Ardizzone. Imperial War Museum, London
+- A Black Aeroplane on a Red Deck, HMS Formidable, Leonard Rosoman, 1945. Imperial War Museum, London
+- A British Cromwell tank, detail of Tanks in a Burning Village, Edward Ardizzone, 1945. Imperial War Museum, London
+- A Confederate officer, detail of Prisoners from the Front, Winslow Homer, 1866. Metropolitan Museum of Art
+- A French airfield, François Flameng
+- A German soldier, detail of the war loan poster Help Us Win!, Fritz Erler, 1917. Bibliothèque nationale de France
+- A German submarine meets a disguised British warship, Willy Stöwer, 1917
+- A German submarine, detail of a painting by Willy Stöwer, 1917
+- A Janissary of War with a Lion, Jacopo Ligozzi, about 1580. Metropolitan Museum, New York
+- A Landsknecht, from The Knight and the Landsknecht, Albrecht Dürer, about 1496
+- A Macedonian block of 256 men. Drawing from T. A. Dodge, 1890
+- A Numidian rider. Drawing from T. A. Dodge, 1891
+- A Polish winged hussar, Aleksander Orłowski, early 19th century
+- A Prussian siege battery before Paris, wood engraving, 1870 or 1871. Paris Musées
+- A Tank, C. R. W. Nevinson, 1917. Imperial War Museum, London
+- A US Marine on Peleliu, detail of That Two-Thousand Yard Stare, Tom Lea, 1944. US Army Center of Military History
+- A Union infantryman, detail of Prisoners from the Front, Winslow Homer, 1866. Metropolitan Museum of Art
+- A battle between Swiss and Landsknechts, drawing by Hans Holbein the Younger, about 1524
+- A billet outside Paris, Anton von Werner, 1894. Alte Nationalgalerie, Berlin
+- A captured Zouave, detail of an Episode from the Franco-Prussian War, Christian Sell, 1881
+- A cuirassier fires his pistol, engraving of the 17th century
+- A fleet of galleys, Frans Huys after Pieter Bruegel the Elder, about 1561 to 1565. Metropolitan Museum, New York
+- A hussar of the regiment Nádasdy, David Morier, about 1750. Royal Collection
+- A knight does homage. Westminster Psalter, about 1250. British Library
+- A landing craft on Omaha Beach, detail of The Tough Beach, Dwight Shepler, 1944. US Navy
+- A man with a handgun, engraving published by Hendrick Goltzius, about 1585
+- A man-at-arms, Albrecht Dürer, 1498. Albertina, Vienna
+- A musketeer from the Wapenhandelinghe, the book of drill by Jacob de Gheyn II, 1607, coloured later
+- A sepoy of the Madras Native Infantry and his wife, Indian painter, about 1810
+- A slinger from the Balearic Islands. Drawing by Johnny Shumate
+- A trebuchet, drawn by Eugène Viollet-le-Duc, 19th century
+- A trench in the distillery of Vauxrot near Soissons, François Flameng, 1915
+- A volunteer of 1794, drawn by P. Sellier after a German print of the time. From the diary of Sergeant Fricasse, Paris, 1882
+- APC on the DMZ, James S. Hardy, 1969 to 1970. US Army Vietnam Combat Artists Program
+- Admiral Togo on the bridge of the Mikasa, Tojo Shotaro
+- Admiral Togo on the bridge of the Mikasa, detail of a painting by Tojo Shotaro
+- Albrecht von Wallenstein, workshop of Anthony van Dyck. Bavarian State Painting Collections
+- Alessandro Farnese, Otto van Veen, about 1585 to 1592
+- Alfonso VIII and Queen Eleanor, from a book of about 1175 to 1200
+- American dive bombers at Midway, detail of a drawing by Griffith Baily Coale, 1942. US Navy
+- American infantry in the Pacific, detail of Assault Groups Taking Cover, Aaron Bohrod, 1943. US Army Center of Military History
+- An Agrianian javelin man. Drawing by Johnny Shumate
+- An Inca captain against warriors of Chile, drawn by Felipe Guaman Poma de Ayala, about 1615. Royal Library, Copenhagen
+- An attack across footbridges, François Flameng
+- And You?, a war loan poster with a German airman, Fritz Erler, 1917 to 1918
+- Anzac, the landing 1915, George Lambert, 1920 to 1922. Australian War Memorial, Canberra
+- Archery practice, from the Luttrell Psalter, about 1325 to 1340. British Library
+- Assault Groups Taking Cover, Aaron Bohrod, 1943. US Army Center of Military History
+- Atahualpa, unknown artist of Peru, 18th century. Brooklyn Museum
+- Attack at Twilight, Roger Blum, 1966. US Army Vietnam Combat Artists Program
+- Babur, painted in India about 1605 to 1615. British Museum, London
+- Battle of Britain, Paul Nash, 1941. Imperial War Museum, London
+- Batu, Chinese drawing made centuries later
+- Bayeux Tapestry, 11th century
+- Blas de Lezo, painted about 1853. Naval Museum, Madrid
+- Bonaparte at the siege of Toulon, after a drawing by François Grenier, early 19th century
+- Breitenfeld 1631, lithograph by Carl Wahlbom, 19th century. Picture from Wikimedia Commons, CC BY 4.0
+- British soldiers blinded by gas, detail of Gassed, John Singer Sargent, 1919. Imperial War Museum, London
+- British soldiers in the desert, detail of A Battle seen from Battalion HQ, Edward Ardizzone. Imperial War Museum, London
+- Bronze bust from Herculaneum, 19th-century photograph. Naples
+- Bust found at Capua, photographed by Alinari. Naples
+- Byzantines and Arabs, from the Chronicle of John Skylitzes, 12th to 13th century. Madrid
+- Carl Röchling, Prussian guards at Hohenfriedberg
+- Charles V at Mühlberg, Titian, 1548. Prado, Madrid
+- Charles XII, David von Krafft, early 18th century
+- Charles the Bold, workshop of Rogier van der Weyden, about 1460. Berlin
+- Constantine XI, from a 15th-century chronicle. Modena
+- Cortés and his allies after the Sad Night, from the Lienzo de Tlaxcala, 1552, in a 19th-century copy
+- Cromwell at the Battle of Naseby, Charles Landseer, 1851
+- David and Goliath, silver plate made in Constantinople, 629 to 630. Metropolitan Museum, New York
+- Delta Dust Off, Robert T. Myers, 1967. US Army Vietnam Combat Artists Program
+- Detail of Bringing Home the Body of King Charles XII, Gustaf Cederström, 1884
+- Detail of Cromwell at the Battle of Naseby, Charles Landseer, 1851
+- Detail of English Ships and the Spanish Armada, English school, 16th century. Royal Museums Greenwich
+- Detail of The Battle of White Mountain, Pieter Snayers, about 1620
+- Detail of The Capture of Guatimocín, Carlos Esquivel, 1854. Zaragoza Museum
+- Detail of The Capture of Puerto Bello, George Chambers, 1838. Royal Museums Greenwich
+- Detail of The Death of Epaminondas, Benjamin West, 1773
+- Detail of The Death of General Wolfe, Benjamin West, 1770. National Gallery of Canada, Ottawa
+- Detail of The Death of Paulus Aemilius, John Trumbull, 1773
+- Detail of an engraving of the battle of Alcácer Quibir, published in 1629
+- Don Juan of Austria, Alonso Sánchez Coello, 1559 to 1560
+- Edward III, from the Bruges Garter Book, about 1430 to 1440. British Library
+- English Ships and the Spanish Armada, August 1588, English school. Royal Museums Greenwich
+- Engraving of 1827, after an ancient bust
+- Erich Ludendorff, detail of a painting by Hugo Vogel
+- Eugene of Savoy, Jacob van Schuppen, 1718. Rijksmuseum, Amsterdam
+- Ferdinand Foch, William Orpen, 1918. Imperial War Museum, London
+- Flemings with their goedendags, carved on the Courtrai Chest, 14th century. Oxford
+- Four Mexica generals, from the Codex Mendoza, about 1541. Bodleian Library, Oxford
+- Francis I, Jean Clouet, about 1530. Louvre
+- Francisco Pizarro, Amable-Paul Coutan, 1835. Versailles
+- Francisco de Almeida, unknown artist, after 1545. National Museum of Ancient Art, Lisbon
+- François-Christophe Kellermann, 19th-century engraving
+- Frederick II, Anton Graff, 1781. Charlottenburg, Berlin
+- French infantry, detail of The Defence of Champigny, Édouard Detaille, 1879. Metropolitan Museum of Art
+- French soldiers in the ruins of Dompierre on the Somme, detail, François Flameng, July 1916
+- French troops cross the Great Saint Bernard, print after a drawing by Auguste Raffet
+- Gassed, John Singer Sargent, 1919. Imperial War Museum, London
+- Gebhard Leberecht von Blücher, after Paul Ernst Gebauer, 19th century
+- General Castaños, detail of The Surrender of Bailén, José Casado del Alisal, 1864. Prado, Madrid
+- General Kuropatkin at Liaoyang, Japanese woodblock print, 1904
+- General Tilly, workshop of Anthony van Dyck. Bavarian State Painting Collections
+- George Meade, sketched at his headquarters by Ole Peter Hansen Balling, October 1864. National Portrait Gallery, Washington
+- George Washington at Princeton, Charles Willson Peale, 1779. Pennsylvania Academy of the Fine Arts
+- Gold coin of Heraclius and his son. Metropolitan Museum, New York
+- Gold coin of Valens, 364 to 367. Photo: Somerset County Council
+- Gold coin of Vercingetorix, 52 BC. National Library of France
+- Gold coin struck in Greece, about 196 BC. National Library of France
+- Grenadier of the 18th Royal Irish Regiment, detail of a painting by David Morier, 1751. Royal Collection
+- Grenadiers of the Guard, detail of The Battle of Jena, after Horace Vernet, 1836
+- Guards from the palace of Darius I at Susa, about 510 BC. Louvre
+- Gunners at Nagashino, detail of a painted screen of the Edo period
+- Gunship in the Delta, Stephen H. Sheldon, 1967. US Army Vietnam Combat Artists Program
+- Gustavus Adolphus on horseback, painting of the 17th century
+- HMS Invincible blows up at Jutland, sketch by William Lionel Wyllie. National Maritime Museum, London
+- HMS Victory at Portsmouth, English print of the 19th century
+- HMS Warrior and HMS Warspite at Jutland, etching by William Lionel Wyllie. National Maritime Museum, London
+- HMS Warspite at Jutland, detail of an etching by William Lionel Wyllie. National Maritime Museum, London
+- Hannibal’s elephants cross the Rhône, as Henri Motte imagined them in 1878
+- Harold on a ship. Bayeux Tapestry, about 1070
+- Helmuth von Moltke, Franz von Lenbach, 1890
+- Henry IV of France, Frans Pourbus the Younger, about 1610. Louvre, Paris
+- Henry V, unknown artist, 16th century. National Portrait Gallery, London
+- Hernán Cortés, drawn by Christoph Weiditz, 1529
+- Hindenburg and Ludendorff at Tannenberg, Hugo Vogel
+- Hindenburg and Ludendorff at the map table, Hugo Vogel
+- Honda Tadakatsu, Japanese painting of about 1600 or later
+- Hoplites on the Chigi vase, about 640 BC. Villa Giulia, Rome
+- Horatio Nelson, 19th-century engraving after a portrait from life
+- In the ruins of the church of Dompierre, François Flameng, July 1916
+- Ivory panel, about AD 400, usually said to be the general Stilicho. Monza cathedral. Photo: O. Mustafin
+- Jacques-Louis David, Napoleon crossing the Alps
+- James Wolfe, attributed to Joseph Highmore, 18th century
+- Japanese battleships, detail of The Battle of Tsushima, Tojo Shotaro
+- Joachim Murat, after the painting by François Gérard. Versailles
+- Joan of Arc, drawn by a clerk in Paris, 10 May 1429
+- John III Sobieski, painted by an artist of his court, late 17th century
+- John Singer Sargent, Gassed, 1919
+- Kara Mustafa Pasha, unknown Austrian painter, after 1683
+- King Cetshwayo, Carl Rudolph Sohn, 1882. Royal Collection
+- Knights attack, from the Morgan Picture Bible, Paris, about 1245
+- La Mitrailleuse, C. R. W. Nevinson, 1915. Tate, London
+- Landing on HMS Pursuer, Stephen Bone, November 1943. Imperial War Museum, London
+- Lord Fitzroy Somerset, later Lord Raglan, Jan Willem Pieneman, about 1821. Apsley House, London
+- Louis II de Bourbon, the Great Condé, after Justus van Egmont. Versailles
+- Ludwig von Benedek as a colonel, lithograph by August Prinzhofer, 1849
+- Marble copy of a portrait of about 55 BC. Ny Carlsberg Glyptotek, Copenhagen
+- Marshal Davout, print after the painting by Claude Gautherot
+- Marshal Joffre, Henry Jacquier
+- Marshal Ney at the retreat from Russia, after Adolphe Yvon, 1856. Versailles
+- Marshal Ney, print after the portrait by François Gérard
+- Marshal Saxe, Maurice Quentin de La Tour, about 1748. Dresden
+- Maurice of Nassau, Michiel van Mierevelt, about 1607. Rijksmuseum, Amsterdam
+- Medallion on a brass basin signed by Muhammad ibn al-Zayn, about 1330 to 1340. Louvre
+- Mehmed II, Gentile Bellini, 1480. National Gallery, London
+- Men of the 93rd Highlanders, detail of The Thin Red Line, Robert Gibb, 1881. National War Museum, Edinburgh
+- Mikhail Kutuzov, after a portrait by Roman Volkov, early 19th century
+- Moctezuma II, unknown artist, 17th century
+- Mongol riders, from a Persian history of the world, early 14th century
+- Mons Meg, 1449. Edinburgh Castle. Photo: Kim Traynor, CC BY-SA 3.0
+- Napoleon Crossing the Alps, Jacques-Louis David, about 1801 to 1805
+- Napoleon III and Bismarck on the morning after Sedan, print after Wilhelm Camphausen, 1878
+- Napoleon III, detail of a print after Wilhelm Camphausen, 1878
+- Napoleon at Waterloo, print after Charles de Steuben, about 1835
+- Norman archers. Bayeux Tapestry, about 1070
+- Norman knights at Hastings. Bayeux Tapestry, about 1070
+- Oda Nobunaga, Kanō Sōshū, 1583. Chōkō-ji, Toyota
+- Oliver Cromwell, after Samuel Cooper
+- On the road to Verdun: the relief, detail, François Flameng, 1916
+- Otto von Bismarck, detail of a print after Wilhelm Camphausen, 1878
+- Ottoman riders at Mohács, from the Süleymanname, 1558. Topkapı Palace
+- Paolo Uccello, The Battle of San Romano, about 1438
+- Parachutes, Eric Kennington, 1941. Imperial War Museum, London
+- Patrice de MacMahon at Magenta, Horace Vernet, 1860. Versailles
+- Paul von Hindenburg, detail of a painting by Hugo Vogel
+- Peter the Great, Jean-Marc Nattier, 1717
+- Philip Augustus receives the keys of a city. Grandes Chroniques de France, 14th century
+- Pizarro, Almagro and the priest in front of Atahualpa, drawn by Felipe Guaman Poma de Ayala, about 1615
+- Poilu and Tommy, William Orpen, 1917. Imperial War Museum, London
+- Portrait of the Tusculum type, about 45 BC
+- Portuguese carracks off a rocky coast, circle of Joachim Patinir, about 1540. Royal Museums Greenwich
+- Prince Maurice at the Battle of Nieuwpoort, Pauwels van Hillegaert, about 1632 to 1640. Rijksmuseum, Amsterdam
+- Prisoners from the Front, Winslow Homer, 1866. Metropolitan Museum of Art
+- Prussian Guards at Le Bourget, October 1870, detail of a painting by Carl Röchling
+- Prussian Uhlans, detail of an Episode from the Franco-Prussian War, Christian Sell, 1881
+- Reinforcements Landing, Ronald Pepin, 1966. US Army Vietnam Combat Artists Program
+- Relief at Persepolis, about 480 BC
+- Riders of Marrakesh, from the Cantigas de Santa María of Alfonso X, about 1280. El Escorial
+- Robert Clive and Mir Jafar after the Battle of Plassey, Francis Hayman, about 1760. National Portrait Gallery, London
+- Robert Clive, Nathaniel Dance, about 1770
+- Robert E. Lee, Edward Caledon Bruce, 1864 to 1865. National Portrait Gallery, Washington
+- Robert F. Sargent, US Coast Guard, Omaha Beach, 6 June 1944
+- Roman soldiers, relief from Rome, late 2nd century BC. Louvre
+- Saladin takes the True Cross from Guy. Matthew Paris, 13th century. Cambridge
+- Searching a Village, Robert Knight, 1966. US Army Vietnam Combat Artists Program
+- Sebastian of Portugal, Cristóvão de Morais, about 1571 to 1574. National Museum of Ancient Art, Lisbon
+- Sharpshooter, Winslow Homer, 1863. Portland Museum of Art
+- Silver coin of Philip V. Museum of Fine Arts, Boston
+- Sir Douglas Haig, William Orpen, 30 May 1917. Imperial War Museum, London
+- Sir Francis Drake, Marcus Gheeraerts the Younger, 1591
+- Sir John Jellicoe, 1918. Imperial War Museum, London
+- Sir John Monash, John Longstaff, 1919
+- Soldiers at Yorktown, drawn by Jean-Baptiste-Antoine de Verger, a French officer who was there, 1781
+- Squadron Leader Douglas Bader, Eric Kennington, 1940. Imperial War Museum, London
+- Subutai, Chinese drawing made centuries later
+- Suleiman at Mohács, from the Süleymanname, 1558. Topkapı Palace
+- Suleiman, workshop of Titian, about 1530. Kunsthistorisches Museum, Vienna
+- Swamp Patrol, Felix Sanchez, 1966. US Army Vietnam Combat Artists Program
+- Tank in Hobo Woods, Ronald Pepin, 1966. US Army Vietnam Combat Artists Program
+- Tank, Bruce N. Rigby, 1969 to 1970. US Army Vietnam Combat Artists Program
+- Tanks, William Orpen, 1917. Imperial War Museum, London
+- That Two-Thousand Yard Stare, Tom Lea, 1944. US Army Center of Military History
+- The 24th Regiment, detail of The Battle of Isandlwana, Charles Edwin Fripp, 1885. National Army Museum, London
+- The Alexander Mosaic, Pompeii, about 100 BC, copy of a lost painting. Naples
+- The Alexander Mosaic, Pompeii, about 100 BC. Naples
+- The Battle of Austerlitz, print after François Gérard, 1810. Versailles
+- The Battle of Fontenoy, Horace Vernet, 1828. Versailles
+- The Battle of Gettysburg, print after Thure de Thulstrup, 1887. Library of Congress
+- The Battle of Hampton Roads, chromolithograph by Kurz & Allison, 1889. Library of Congress
+- The Battle of Isandlwana, Charles Edwin Fripp, 1885. National Army Museum, London
+- The Battle of Königgrätz, Georg Bleibtreu, 1868. German Historical Museum, Berlin
+- The Battle of Midway, mural by Griffith Baily Coale. US Navy
+- The Battle of Poltava, Louis Caravaque, about 1718. Hermitage, Saint Petersburg
+- The Battle of Rocroi, François-Joseph Heim, 1834. Versailles
+- The Battle of Santiago de Cuba, print of 1898
+- The Battle of Trafalgar, J. M. W. Turner, 1824. National Maritime Museum, Greenwich
+- The Battle of Tsushima, Tojo Shotaro
+- The Battle of White Mountain, Pieter Snayers, about 1620
+- The Battle of Zama, Cornelis Cort, 1567
+- The Battle of the Golden Spurs, print after the painting by Nicaise de Keyser, 19th century
+- The Cemetery of Saint-Privat, Alphonse de Neuville, 1881. Musée d’Orsay
+- The Charge of the Light Brigade, detail of a print after Richard Caton Woodville, 1894
+- The Charge of the Light Brigade, print after Richard Caton Woodville, 1894
+- The Charging Chasseur, Théodore Géricault, 1812. Louvre, Paris
+- The Death of General Wolfe, Benjamin West, 1770. National Gallery of Canada, Ottawa
+- The Death of Nelson, Benjamin West, 1806. Walker Art Gallery, Liverpool
+- The Death of Paulus Aemilius at Cannae, John Trumbull, 1773. Yale
+- The Defence of Champigny, Édouard Detaille, 1879. Metropolitan Museum of Art
+- The Duke of Marlborough and his staff at Blenheim, painting of the early 18th century
+- The Duke of Marlborough, Adriaen van der Werff, 1704
+- The Duke of Wellington, 19th-century drawing after a portrait of about 1814
+- The Dying Gaul, Roman copy of a Greek bronze of about 220 BC. Capitoline Museums
+- The Emperor Napoleon in His Study at the Tuileries, Jacques-Louis David, 1812. National Gallery of Art, Washington
+- The English Lion Let Loose, or Vernon Triumphant, London print, 1741. British Museum
+- The Grand Army arrives at Moscow, print after a drawing by Eugène Charpentier
+- The Great Captain looks at the body of the Duke of Nemours, Federico de Madrazo, 1835. Prado, Madrid
+- The Greek shield, from the inside. Drawing by Johnny Shumate
+- The Heroes of Marathon, Georges Rochegrosse
+- The Japanese Attack on Pearl Harbor, Griffith Baily Coale, 1944. US Navy
+- The Japanese cruisers Mogami and Mikuma under attack, Griffith Baily Coale, 1942. US Navy
+- The Last Cartridges, Alphonse de Neuville, 1873. Bazeilles
+- The Marquis of Montcalm, unknown artist, 19th century, after an older portrait
+- The Monitor and the Virginia, detail of a chromolithograph by Kurz & Allison, 1889
+- The Proclamation of the German Empire, Anton von Werner, 1885. Bismarck Museum, Friedrichsruh
+- The Second of May 1808, Francisco de Goya, 1814. Prado, Madrid
+- The Soldier Carrying His Pike at the Slope, Jacob de Gheyn II, about 1597. Metropolitan Museum, New York
+- The Surrender of Bailén, José Casado del Alisal, 1864. Prado, Madrid
+- The Surrender of Breda, Diego Velázquez, about 1635. Prado, Madrid
+- The Surrender of Lord Cornwallis, John Trumbull, 1820. United States Capitol, Washington
+- The Thin Red Line, Robert Gibb, 1881. National War Museum, Edinburgh
+- The Third of May 1808, Francisco de Goya, 1814. Prado, Madrid
+- The Tough Beach, Dwight Shepler, 1944. US Navy
+- The Wounded Cuirassier, Théodore Géricault, 1814. Louvre, Paris
+- The attack on Le Bourget, 30 October 1870, Carl Röchling
+- The battle of Agincourt, 15th-century manuscript. Lambeth Palace Library
+- The battle of Alcácer Quibir, engraving published in 1629
+- The battle of Courtrai, Grandes Chroniques de France, about 1375 to 1380. National Library of France
+- The battle of Crécy, from a Froissart manuscript, 15th century. National Library of France
+- The battle of Las Navas de Tolosa, Francisco van Halen, 1864
+- The battle of Lepanto, Andrea Vicentino, about 1600. Doge’s Palace, Venice
+- The battle of Morat, from the chronicle of Diebold Schilling, about 1480. Bern
+- The battle of Nagashino, painted screen of the Edo period
+- The battle of Panipat, by Deo Gujarati, from a Baburnama of about 1590
+- The battle of Parwan, 1221, from a Persian manuscript. National Library of France
+- The battle of Pavia, unknown Flemish artist, 16th century
+- The charge of the Scots Greys at Waterloo, after Richard Caton Woodville, about 1900
+- The chariots at Gaugamela, as André Castaigne imagined them in 1899
+- The coming of the Mongols, from the Hungarian Illuminated Chronicle, about 1360
+- The conquest of Tenochtitlan, unknown artist, Mexico, second half of the 17th century. Library of Congress
+- The death of Harold. Bayeux Tapestry, about 1070
+- The elephants Citranand and Udiya fight, from the Akbarnama, about 1590 to 1595
+- The relief of Vienna, painting of the late 17th century
+- The siege of Château Gaillard, drawn by Eugène Viollet-le-Duc, 19th century
+- The siege of Constantinople, Jean Le Tavernier, after 1455. National Library of France
+- The siege of a city, from the Morgan Picture Bible, Paris, about 1245
+- The storming of the churchyard of Leuthen, Carl Röchling, about 1900
+- The village of Biaches on the Somme, François Flameng, March 1917
+- The “Die Hards” at Albuera, after Richard Caton Woodville, about 1900
+- Three grenadiers, among them one of the King’s Regiment, David Morier, about 1750. Royal Collection
+- Training with the bow, from a Mamluk manual of horsemanship. National Library of France
+- Training with the lance, from a Mamluk manual, about 1500
+- Two guards painted on a tomb at Agios Athanasios, Macedonia, late 4th century BC
+- US Army, Vietnam, 1966
+- Ulysses S. Grant before Vicksburg, Ole Peter Hansen Balling, 1865. National Portrait Gallery, Washington
+- Utimuni, a nephew of King Shaka, after George French Angas, The Kafirs Illustrated, 1849
+- Vercingetorix throws down his arms, Lionel Royer, 1899
+- Vietcong, Gary W. Porter, 1966 to 1967. US Army Vietnam Combat Artists Program
+- Vietnamese Soldiers Board Helicopter, Robert Knight, 1966. US Army Vietnam Combat Artists Program
+- Warrior found at Sparta, about 480 BC. Archaeological Museum of Sparta
+- Warrior with a falcata, relief from Osuna, about 200 BC. National Archaeological Museum, Madrid
+- Wellington reviews the British army, 19th-century engraving
+- William lifts his helmet. Bayeux Tapestry, about 1070
+- Winslow Homer, Prisoners from the Front, 1866
+- With the 8th Hussars in Germany: Tanks in a Burning Village, Edward Ardizzone, 1945. Imperial War Museum, London
+
+## Drawn for Campo
+
+- Macarthur’s cap with the eagle, sunglasses and a corncob pipe
+- A british sea harrier, hovering beside a carrier
+- A french general’s cap, and the road to verdun. there is no free painting of pétain from these years
+- A french general’s cap, the cross of lorraine and a bbc microphone
+- A german officer’s cap with captured british goggles, and a petrol can
+- A sagger missile with its control box, and three pumps against a wall of sand
+- A soviet general’s cap, and two arrows round a city
+- A soviet soldier’s cap, a spade and a mine
+- A t-34, a tiger and a sherman, from the side
+- A turkish officer’s fur cap, and a broken watch. there is no free painting of mustafa kemal from these years
+- A vietnamese sun helmet, and a bicycle with three sacks of rice
+- A black beret with two badges, and field glasses
+- A black eye patch, a plan of sinai and an old jug
+- A desert hat with four stars, and an arrow that goes round the outside
+- A helmet with four stars, a note and a cup of coffee
+- A helmet with the badge of the first cavalry division, a huey, and grass as high as a man
+- A helmet, and the gate of the citadel of hue under the old south vietnamese flag
+- A polished helmet, and a revolver with an ivory handle
+- An ak-47 above, and an m16 below
+- An abrams and a t-72, from the side
+- An american phantom, and below it a soviet-built mig-21
+- An american admiral’s cap, and a radio message that was read by the wrong people
+- An american general’s cap, and a chart that always goes up
+- An admiral’s cap, a harrier and a frigate
+- Headphones, a throat microphone and a tank radio
+- The american m1 abrams tank
+- The german panzer iii, from the side
+- The soviet sa-2 missile on its launcher
+- The soviet t-34, from the side
+- The cap of the spanish legion, and the dragon rapide that fetched franco from the canary islands
+- The plotting table in dowding’s headquarters
+- The tank hilda with the flag of the tank corps, cambrai 1917. there is no free painting of byng from these years
+
+## Fonts and code
+
+- Gloock and Instrument Sans, SIL Open Font License (see `fonts/`)
+- three.js, MIT License
